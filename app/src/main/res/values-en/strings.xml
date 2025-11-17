@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prime Finder</string>
+    <string name="n1">1° Number</string>
+    <string name="n2">2° Number</string>
+    <string name="in_n1">Insert 1° number</string>
+    <string name="in_n2">Insert 2° number</string>
+    <string name="button_calc">Search</string>
+    <string name="title">Primes in interval</string>
+    <string name="invalid_num">Insert valid Numbers</string>
+    <string name="no_primes">There are no primes in the interval.</string>
+</resources>

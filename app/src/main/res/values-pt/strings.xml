@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Encontra Primos</string>
+    <string name="n1">1° Número</string>
+    <string name="n2">2° Número</string>
+    <string name="in_n2">Insira o 2° número</string>
+    <string name="button_calc">Buscar</string>
+    <string name="in_n1">Insira o 1° número</string>
+    <string name="title">Primos no intervalo</string>
+    <string name="invalid_num">Insira número válidos</string>
+    <string name="no_primes">Não tem Primos no intervalo.</string>
+</resources>

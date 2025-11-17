@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Prime Finder</string>
+    <string name="n1">N1</string>
+    <string name="n2">N2</string>
+    <string name="in_n1">n1</string>
+    <string name="in_n2">n2</string>
+    <string name="button_calc">\?</string>
+    <string name="title">N1...P...N2</string>
+    <string name="invalid_num">!N1 !N2</string>
+    <string name="no_primes">!Np</string>
+</resources>
